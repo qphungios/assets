@@ -7,39 +7,6 @@
   "icon": "assets/icon.png",
   "packages": [
     {
-      "identifier": "aimbotsh",
-      "name": " BYPASS IN LOVE ( SẢNH )",
-      "author": "𝐀𝐃𝐃𝐌𝐈𝐍 • 𝐌𝐚̣̂𝐩 𝐇𝐚̀𝐢 𝐇𝐮̛𝐨̛́𝐜",
-      "version": "1.0.0",
-      "summary": "𝐀𝐃𝐃𝐌𝐈𝐍 • 𝐌𝐚̣̂𝐩 𝐇𝐚̀𝐢 𝐇𝐮̛𝐨̛́𝐜",
-      "description": " Zalo 0384307397 ",
-      "category": "𝐀𝐯𝐚𝐭𝐚𝐫",
-      "tags": [
-        "𝐀𝐯𝐚𝐭𝐚𝐫",
-        "𝐀𝐯𝐚𝐭𝐚𝐫"
-      ],
-      "publishedAt": "2026-09-15T07:15:00Z",
-      "download": "packages/qpbypass.3105",
-      "sha256": "27a88a793f11b5dad79da75381e8494ba681a9ae006a0abb339c5b364cdb56c2",
-      "size": 2899097,
-      "supportedOS": [
-    {
-      "minimum": "15.0",
-      "maximum": "36.7"
-    }
-      ],
-      "featured": true,
-      "isPrivate": false,
-      "icon": "assets/icon.png",
-      "screenshots": [
-        "assets/IMG_0361.png",
-        "assets/IMG_0804.png",
-        "assets/IMG_3456.png",
-        "assets/IMG_1208.png"
-      ],
-      "password": "@qphungios"
-    },
-    {
       "identifier": "dns",
       "name": " DNS - ( 53b3a5 ) ",
       "author": "𝐀𝐃𝐃𝐌𝐈𝐍 • 𝐌𝐚̣̂𝐩 𝐇𝐚̀𝐢 𝐇𝐮̛𝐨̛́𝐜",
