@@ -177,7 +177,7 @@
   <div id="drop">
     <div id="dropText">
       <b>Bấm để chọn file bundle</b>
-      <span>assetindexer / shaders / optionalavatarres_commonab_shader</span>
+      <span>assetindexer </span>
     </div>
     <input type="file" id="file" class="hide">
   </div>
@@ -201,108 +201,9 @@
         <div class="n">nam x=−0.313340 · nữ x=−0.23 z=−0.01 · scale ±1.5555556</div>
       </div>
     </label>
-    <label class="pre">
-      <input type="radio" name="p" value="3">
-      <div>
-        <div class="t">3 · Định vị súng</div>
-        <div class="d">Đổi màu súng, màu viền súng và màu keo của <code>backweapon</code>, <code>brmobilebumpspec</code>, <code>brmobilebumpspecdecal</code>. Nhận file <b>shaders</b> gốc hoặc đã mod.</div>
-        <div class="n">_XRayColor · _OutLineColor · _OutLineWidth · _DimColor</div>
-      </div>
-    </label>
-    <label class="pre">
-      <input type="radio" name="p" value="4">
-      <div>
-        <div class="t">4 · Định vị nhân vật</div>
-        <div class="d">Thay toàn bộ shader nhân vật (da, tóc, quần áo, mũ) bằng <code>hologram</code> phát sáng. Nhận file <b>optionalavatarres_commonab_shader</b> gốc hoặc đã mod.</div>
-        <div class="n">_TintColor · _RimColor · _ScanColor · đường quét · nhiễu</div>
-      </div>
-    </label>
   </div>
 
-  <details class="panel adv" id="colBox">
-    <summary>Màu preset 3</summary>
-    <div class="cols">
-      <div class="cfld">
-        <label>Màu súng <span class="dim">(_XRayColor)</span></label>
-        <div class="crow">
-          <input type="color" id="cXray" value="#111111">
-          <input type="text" id="tXray" value="#111111" spellcheck="false">
-        </div>
-      </div>
-      <div class="cfld">
-        <label>Màu viền súng <span class="dim">(_OutLineColor)</span></label>
-        <div class="crow">
-          <input type="color" id="cLine" value="#ffffff">
-          <input type="text" id="tLine" value="#FFFFFF" spellcheck="false">
-        </div>
-      </div>
-      <div class="cfld">
-        <label>Màu Keo <span class="dim">(_DimColor)</span></label>
-        <div class="crow">
-          <input type="color" id="cDim" value="#111111">
-          <input type="text" id="tDim" value="#111111" spellcheck="false">
-        </div>
-      </div>
-    </div>
-    <div class="wfld">
-      <label>Độ dày viền <span class="dim">(_OutLineWidth)</span> — <b id="wVal">4.0</b></label>
-      <input type="range" id="rWidth" min="0" max="20" step="0.5" value="4">
-    </div>
-    <div class="afld">
-      <label>Độ đục màu súng <span class="dim">(alpha)</span> — <b id="aVal">1.00</b></label>
-      <input type="range" id="rAlpha" min="0" max="1" step="0.05" value="1">
-    </div>
-    <div class="note">Màu ghi vào shader dưới dạng 4 số thực RGBA (16 byte tại chỗ) — kích thước file không đổi. Đây là <code>m_DefValue</code>, giá trị mặc định của shader.</div>
-  </details>
 
-  <details class="panel adv" id="holoBox">
-    <summary>Màu preset 4</summary>
-    <div class="cols">
-      <div class="cfld">
-        <label>Màu nhân vật <span class="dim">(_TintColor)</span></label>
-        <div class="crow">
-          <input type="color" id="cTint" value="#00ffff">
-          <input type="text" id="tTint" value="#00FFFF" spellcheck="false">
-        </div>
-      </div>
-      <div class="cfld">
-        <label>Màu sáng mép <span class="dim">(_RimColor)</span></label>
-        <div class="crow">
-          <input type="color" id="cRim" value="#00ffff">
-          <input type="text" id="tRim" value="#00FFFF" spellcheck="false">
-        </div>
-      </div>
-      <div class="cfld">
-        <label>Màu quét <span class="dim">(_ScanColor)</span></label>
-        <div class="crow">
-          <input type="color" id="cScan" value="#000000">
-          <input type="text" id="tScan" value="#000000" spellcheck="false">
-        </div>
-      </div>
-    </div>
-    <div class="afld">
-      <label>Độ đục nhân vật <span class="dim">(_TintColor alpha)</span> — <b id="tintAVal">1.00</b></label>
-      <input type="range" id="rTintA" min="0" max="1" step="0.05" value="1">
-    </div>
-    <div class="afld">
-      <label>Độ mạnh sáng mép <span class="dim">(_RimColor alpha)</span> — <b id="rimAVal">1.00</b></label>
-      <input type="range" id="rRimA" min="0" max="1" step="0.05" value="1">
-    </div>
-    <div class="afld">
-      <label>Độ mạnh quét <span class="dim">(_ScanColor alpha)</span> — <b id="scanAVal">1.00</b></label>
-      <input type="range" id="rScanA" min="0" max="1" step="0.05" value="1">
-    </div>
-    <div class="fxrow">
-      <label class="chk"><input type="checkbox" id="kXray" checked>
-        <span><b>Xuyên tường</b> <span class="dim">(zTest = Always)</span></span></label>
-      <label class="chk"><input type="checkbox" id="kLine">
-        <span>Đường quét ngang <span class="dim">(_Line)</span></span></label>
-      <label class="chk"><input type="checkbox" id="kGlitch">
-        <span>Nhiễu / giật <span class="dim">(_LineAndGlitch)</span></span></label>
-    </div>
-    <div class="note"><b>Xuyên tường</b> đặt <code>zTest = 8 (Always)</code> trong render state — đây mới là thứ làm nhân vật hiện qua vật cản, màu sắc chỉ quyết định trông ra sao. Bỏ tick trả về <code>4 (LEqual)</code>, nhân vật bị tường che như bình thường.<br>Hai hiệu ứng còn lại: bỏ tick cả hai = đúng công thức bản mod đang chạy (thân đặc, dễ nhìn địch). Tick vào bật hiệu ứng hologram gốc — có đường kẻ cắt ngang người. Muốn thấy dải quét thì đặt <b>màu quét</b> khác đen.</div>
-    <div class="note"><b>Khác với định vị súng:</b> <code>hologram</code> chỉ có 1 pass và không có tham số bề dày. <code>_RimColor</code> là <i>fresnel rim</i> — sáng dần ở mép cơ thể theo góc nhìn, không phải đường viền nét như <code>_OutLineWidth</code> của preset 3 (shader đó có pass riêng phóng to mô hình để vẽ viền). Muốn thấy rõ sáng mép thì hạ <b>độ đục nhân vật</b> xuống, nếu không màu nền sẽ lấn át.</div>
-  </details>
 
   <details class="panel adv" id="advBox">
     <summary>Tinh chỉnh preset 2</summary>
@@ -364,16 +265,6 @@
         <div class="pg-num">PRESET 2</div>
         <div class="pg-name">AimDrag USP</div>
         <div class="pg-desc">Bone Head giả + indexer 12 mục, kéo aim mượt cân cap</div>
-      </div>
-      <div class="pg-item">
-        <div class="pg-num">PRESET 3</div>
-        <div class="pg-name">Định vị súng</div>
-        <div class="pg-desc">X-Ray súng hiện qua tường, đổi màu tuỳ ý (file shaders)</div>
-      </div>
-      <div class="pg-item">
-        <div class="pg-num">PRESET 4</div>
-        <div class="pg-name">Định vị nhân vật</div>
-        <div class="pg-desc">Hologram xuyên tường toàn thân, chỉnh màu + hiệu ứng</div>
       </div>
     </div>
   </div>
@@ -1928,35 +1819,7 @@ $('#go').onclick = async () => {
       fx: parseFloat($('#fx').value), fz: parseFloat($('#fz').value),
       mx: parseFloat($('#mx').value), s:  parseFloat($('#sc').value)
     });
-    else if (p === '3') {
-      const grab = (id, name) => {
-        const v = hex2rgb($('#' + id).value);
-        if (!v) throw new Error(`Mã màu ${name} không hợp lệ: "${$('#'+id).value}" (cần dạng #RRGGBB).`);
-        return v;
-      };
-      res = await applyPreset3(ORIG, BUN, {
-        xray:  grab('tXray', 'súng'),
-        line:  grab('tLine', 'viền súng'),
-        dim:   grab('tDim',  'keo'),
-        width: parseFloat($('#rWidth').value),
-        alpha: parseFloat($('#rAlpha').value)
-      });
-    }
-    else {
-      const grab = (id, name) => {
-        const v = hex2rgb($('#' + id).value);
-        if (!v) throw new Error(`Mã màu ${name} không hợp lệ: "${$('#'+id).value}" (cần dạng #RRGGBB).`);
-        return v;
-      };
-      res = await applyPreset4(ORIG, BUN, {
-        tint:  grab('tTint', 'nhân vật'),  tintA:  parseFloat($('#rTintA').value),
-        rim:   grab('tRim',  'viền'),      rimA:   parseFloat($('#rRimA').value),
-        scan:  grab('tScan', 'quét'),      scanA:  parseFloat($('#rScanA').value),
-        xray:   $('#kXray').checked,
-        line:   $('#kLine').checked,
-        glitch: $('#kGlitch').checked
-      });
-    }
+    else throw new Error('Preset không được hỗ trợ.');
   } catch(e){
     render('#out', `<div class="msg bad">${esc(e.message)}</div>`);
     return;
