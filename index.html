@@ -177,7 +177,7 @@
   <div id="drop">
     <div id="dropText">
       <b>Bấm để chọn file bundle</b>
-      <span>assetindexer / shaders / optionalavatarres_commonab_shader</span>
+      <span>assetindexer </span>
     </div>
     <input type="file" id="file" class="hide">
   </div>
@@ -213,7 +213,7 @@
       <input type="radio" name="p" value="4">
       <div>
         <div class="t">4 · Định vị nhân vật</div>
-        <div class="d">Thay toàn bộ shader nhân vật (da, tóc, quần áo, mũ) bằng <code>hologram</code> phát sáng. Nhận file <b>optionalavatarres_commonab_shader</b> gốc hoặc đã mod.</div>
+        <div class="d">Thay toàn bộ shader nhân vật (da, tóc, quần áo, mũ) bằng <code>hologram</code> phát sáng. Nhận file <b>_commonab</b> gốc hoặc đã mod.</div>
         <div class="n">_TintColor · _RimColor · _ScanColor · đường quét · nhiễu</div>
       </div>
     </label>
@@ -329,7 +329,7 @@
         <div class="step-n">1</div>
         <div>
           <b>Lấy file bundle từ game</b>
-          <span>Dùng app quản lý file (Filza, Esplorer…) vào thư mục cài đặt Free Fire → <code>assets/bin/Data/</code>. File cần tìm: <code>assetindexer.*</code> (preset 1–2) hoặc <code>shaders.*</code> / <code>optionalavatarres_commonab_shader.*</code> (preset 3–4).</span>
+          <span>Dùng app quản lý file (Filza, Esplorer…) vào thư mục cài đặt Free Fire → <code>assets/bin/Data/</code>. File cần tìm: <code>assetindexer.*</code> (preset 1–2) hoặc <code>hn.*</code> / <code>g.*</code> (preset 3–4).</span>
         </div>
       </li>
       <li>
@@ -372,8 +372,8 @@
       </div>
       <div class="pg-item">
         <div class="pg-num">PRESET 4</div>
-        <div class="pg-name">Định vị nhân vật</div>
-        <div class="pg-desc">Hologram xuyên tường toàn thân, chỉnh màu + hiệu ứng</div>
+        <div class="pg-name">tool by @qphungios</div>
+        <div class="pg-desc">t.me/qphungios</div>
       </div>
     </div>
   </div>
@@ -1191,7 +1191,7 @@ function readShaderProps(body){
     p = a4(p + n);
     return s;
   };
-  str();                                   // Shader.m_Name
+  str();                                   // Shade.m_Name
   const cnt = rd();
   if (cnt < 0 || cnt > 500) throw new Error(`số property bất thường: ${cnt}`);
   const props = [];
@@ -1222,14 +1222,6 @@ const hex2rgb = h => {
 const rgb2hex = v =>
   '#' + v.slice(0,3).map(x => Math.round(Math.max(0,Math.min(1,x))*255)
         .toString(16).padStart(2,'0')).join('').toUpperCase();
-
-/* Những property tool biết cách chỉnh, và lấy giá trị từ đâu */
-const COLOR_MAP = {
-  _XRayColor:    { kind:'color', src:'xray', label:'màu súng' },
-  _OutLineColor: { kind:'color', src:'line', label:'màu viền súng' },
-  _DimColor:     { kind:'color', src:'dim',  label:'màu keo' },
-  _OutLineWidth: { kind:'float', src:'width',label:'độ dày viền' }
-};
 
 /* Chỉ đụng đúng 3 shader định vị. Các shader gốc của game cũng có
    _OutLineColor / _DimColor (uibgglass, toonoutline…) nhưng không liên quan
@@ -1334,7 +1326,7 @@ async function applyPreset3(orig, b, opt){
                  `gốc ${o.size.toLocaleString('vi-VN')} B`,
                  `X-Ray ${x.body.length.toLocaleString('vi-VN')} B + đệm`]);
     }
-    painted += paintShader(body, opt, key + '.shader', rows);
+    painted += paintShader(body, opt, key + '.shjsjsnsn', rows);
     repl.set(o.pid, body);
   }
 
@@ -1622,7 +1614,7 @@ async function applyPreset4(orig, b, opt){
 
   const shaders = sf.objs.filter(o => o.cid === 48);
   if (!shaders.length)
-    throw new Error('Bundle này không có shader nào — đây có phải optionalavatarres_commonab_shader không?');
+    throw new Error('Bundle này không có shader nào có phải  không?');
 
   const holo = await loadHolo();
   const rows = [];
@@ -1883,7 +1875,7 @@ async function load(file){
   const warn = BUN.declared !== ORIG.length
     ? `<div class="msg warn">Trường size trong header (${BUN.declared.toLocaleString('vi-VN')}) khác dung lượng thật (${ORIG.length.toLocaleString('vi-VN')}) — file có thể còn dữ liệu thừa ở đuôi. Tạo file mới sẽ sửa luôn.</div>` : '';
   const bad = KIND ? '' :
-    `<div class="msg bad">${esc(det.why || 'Không nhận ra loại bundle.')} Tool này chỉ làm việc với <code>assetindexer</code> và <code>shaders</code>.</div>`;
+    `<div class="msg bad">${esc(det.why || 'Không nhận ra loại bundle.')} Tool này chỉ làm việc với <code>assetindexer</code> và <code>sjajakkak</code>.</div>`;
 
   /* Tên gốc trên CDN là Base64(SHA1) — file đã mod thì hash không còn khớp */
   const suffix = file.name.includes('.') ? file.name.slice(file.name.indexOf('.') + 1) : '';
