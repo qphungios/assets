@@ -146,7 +146,7 @@ body.locked #gate{display:flex}
     <span class="pfp" role="img" aria-label="Ảnh qphungios"></span>
     <h2 id="gTitle">Nhập key để truy cập</h2>
     <p></p>
-    <button type="button" class="keyshow" id="gShow" title="Bấm để điền key"><small></small><code>telegram @qphungios</code></button>
+    <div class="keyshow" id="gShow"><small></small><code>telegram @qphungios</code></div>
     <div class="exp" id="gExp"></div>
     <input type="text" id="gKey" placeholder="Nhập key tại đây" autocomplete="off" autocapitalize="off" spellcheck="false">
     <button class="primary" id="gBtn" type="button">Đăng nhập</button>
@@ -156,7 +156,7 @@ body.locked #gate{display:flex}
 <script>
 (function(){
   /* ====== SỬA Ở ĐÂY ====== */
-  var K="make by @qphungios";          // key
+  var K="qphungios-000951D63A85401E";          // key
   var EXPIRE="2026-12-17T23:59:59+07:00";      // hạn sử dụng (giờ VN), định dạng YYYY-MM-DDTHH:MM:SS+07:00
   /* ======================= */
   var S="qph_access_ok",T=new Date(EXPIRE).getTime();
@@ -187,7 +187,6 @@ body.locked #gate{display:flex}
     refresh();
     setInterval(refresh,30000);   // đang dùng mà hết hạn thì tự khoá
     b.addEventListener("click",go);
-    document.getElementById("gShow").addEventListener("click",function(){f.value=K;f.focus();});
     f.addEventListener("keydown",function(ev){if(ev.key==="Enter")go();});
   });
 })();
