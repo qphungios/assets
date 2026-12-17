@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "identifier": "qphungios.com",
   "name": "𝐇𝟒𝐜𝐤 • 𝐅𝐫𝐞𝐞 𝐅𝐢𝐫𝐞 𝐕𝐍",
-  "description": "make by @qphungios",
+  "description": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
   "accentColor": "#008080",
-  "icon": "assets/icon.png",
+  "icon": "assets/gioi.png",
   "packages": [
     {
       "identifier": "bypass",
-      "name": " mua hack ob56 ib admin 👇🏻",
-      "author": "qphungios",
+      "name": " Bypass Avatar ",
+      "author": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
       "version": "1.0.0",
-      "summary": "𝐚𝐝𝐦𝐢𝐧 • 𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬",
-      "description": " 𝐙𝐚𝐥𝐨 𝟎𝟑𝟒𝟖𝟔𝟎𝟗𝟓𝟔𝟐 • 𝐓𝐞𝐥𝐞𝐆𝐫𝐚𝐦 @𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ",
-      "category": "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
+      "summary": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "description": " Dowload Ipa : https://ipas.cc/wcbqm1 ",
+      "category": "𝐅𝐢𝐱𝐛𝐚𝐧",
       "tags": [
-        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )",
-        "𝐪𝐩𝐡𝐮𝐧𝐠𝐢𝐨𝐬 ( 𝐚𝐯𝐚𝐭𝐚𝐫 )"
+        "𝐅𝐢𝐱𝐛𝐚𝐧",
+        "𝐅𝐢𝐱𝐛𝐚𝐧"
       ],
       "publishedAt": "2026-09-15T07:15:00Z",
-      "download": "packages/.3105",
-      "sha256": "f941e8fd16820579999309f11fccc4b551504e107a5f0f25258b76560af8c2d2",
-      "size": 373720,
+      "download": "packages/bypass.3105",
+      "sha256": "7cba3aa94b65461c9643b4e056a17c5ddc21a6c864554d83e6c3bd70a950262b",
+      "size": 3028294,
       "supportedOS": [
     {
       "minimum": "15.0",
@@ -30,7 +30,205 @@
       ],
       "featured": true,
       "isPrivate": false,
-      "icon": "assets/icon.png",
+      "icon": "assets/dns.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "qphungios"
+    },
+    {
+      "identifier": "dns",
+      "name": " DNS - ( 53b3a5 ) ",
+      "author": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "version": "1.0.0",
+      "summary": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "description": " Dowload Ipa : https://ipas.cc/wcbqm1 ",
+      "category": "𝐅𝐢𝐱𝐛𝐚𝐧",
+      "tags": [
+        "𝐅𝐢𝐱𝐛𝐚𝐧",
+        "𝐅𝐢𝐱𝐛𝐚𝐧"
+      ],
+      "publishedAt": "2026-09-15T07:15:00Z",
+      "download": "packages/shadow.3105",
+      "sha256": "fe1e04a8bc9d84cdacbccd6a72f03317a137212b5a50df0ac63e29f0608ed66c",
+      "size": 1369454,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": true,
+      "isPrivate": false,
+      "icon": "assets/dns.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "qphungios"
+    },
+    {
+      "identifier": "shadow",
+      "name": " FIXBAN ID ( BẬT SẢNH )",
+      "author": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "version": "1.0.0",
+      "summary": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "description": " Dowload Ipa : https://ipas.cc/squzdg ",
+      "category": "𝐅𝐢𝐱𝐛𝐚𝐧",
+      "tags": [
+        "𝐅𝐢𝐱𝐛𝐚𝐧",
+        "𝐅𝐢𝐱𝐛𝐚𝐧"
+      ],
+      "publishedAt": "2026-09-15T07:15:00Z",
+      "download": "packages/fixbanv2.3105",
+      "sha256": "7a80a7f844dfcc0e078df374599a726f7fcbcd275523a000b1a5cb98a804f26f",
+      "size": 9865145,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": true,
+      "isPrivate": false,
+      "icon": "assets/shadow.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungios"
+    },
+    {
+      "identifier": "aimbot",
+      "name": "FFVN AIMBỤNG ( 40% )",
+      "author": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "version": "1.0.0",
+      "summary": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "description": "Zalo 0866496528 ",
+      "category": "𝐀𝐯𝐚𝐭𝐚𝐫",
+      "tags": [
+        "𝐀𝐯𝐚𝐭𝐚𝐫",
+        "𝐀𝐯𝐚𝐭𝐚𝐫"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/bung.3105",
+      "sha256": "65929a84306cc5887e5ef6da40d4d7f7b65aacb66bd1a3e1ef70091204616b43",
+      "size": 49142,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/gioi.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungios"
+    },
+    {
+      "identifier": "botaim",
+      "name": "FFTH AIMDRAG ( 40% )",
+      "author": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "version": "1.0.0",
+      "summary": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "description": "Zalo 0866496528 ",
+      "category": "𝐀𝐯𝐚𝐭𝐚𝐫",
+      "tags": [
+        "𝐀𝐯𝐚𝐭𝐚𝐫",
+        "𝐀𝐯𝐚𝐭𝐚𝐫"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/drag.3105",
+      "sha256": "6a1c356b5b01ebadfedbc111089fdfe2e069010ee734e1f6b616851ee0a47508",
+      "size": 49130,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/gioi.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungios"
+    },
+    {
+      "identifier": "aimbot2sb",
+      "name": "FFM AIMHEAD ( 40% )",
+      "author": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "version": "1.0.0",
+      "summary": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "description": "Zalo 0866496528  ",
+      "category": "𝐀𝐯𝐚𝐭𝐚𝐫",
+      "tags": [
+        "𝐀𝐯𝐚𝐭𝐚𝐫",
+        "𝐀𝐯𝐚𝐭𝐚𝐫"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/head.3105",
+      "sha256": "ade5e0307bbe555673ae993d38a4097f3ff879c264e512e8d45040317df851d0",
+      "size": 49130,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/gioi.png",
+      "screenshots": [
+        "assets/IMG_0361.png",
+        "assets/IMG_0804.png",
+        "assets/IMG_3456.png",
+        "assets/IMG_1208.png"
+      ],
+      "password": "@qphungios"
+    },
+    {
+      "identifier": "bnhaimbot2",
+      "name": "FFTH AIMNECK ( 40% )",
+      "author": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "version": "1.0.0",
+      "summary": "𝐍𝐠~ 𝐗𝐮𝐚̂𝐧 𝐆𝐢𝐨̉𝐢",
+      "description": "Zalo 0866496528 ",
+      "category": "𝐀𝐯𝐚𝐭𝐚𝐫",
+      "tags": [
+        "𝐀𝐯𝐚𝐭𝐚𝐫",
+        "𝐀𝐯𝐚𝐭𝐚𝐫"
+      ],
+      "publishedAt": "2026-09-15T08:00:00Z",
+      "download": "packages/neck.3105",
+      "sha256": "28236ec02ca25510a1fa967e5a6f8575b9753391c0f72373cc5e45bab91ac1fa",
+      "size": 49131,
+      "supportedOS": [
+    {
+      "minimum": "15.0",
+      "maximum": "36.7"
+    }
+      ],
+      "featured": false,
+      "isPrivate": false,
+      "icon": "assets/gioi.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
