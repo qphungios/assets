@@ -7,39 +7,6 @@
   "icon": "assets/icon.png",
   "packages": [
     {
-      "identifier": "bypass",
-      "name": " Bypass Avatar ",
-      "author": "1",
-      "version": "1.0.0",
-      "summary": "1",
-      "description": " Dowload Ipa : https://ipas.cc/wcbqm1 ",
-      "category": "𝐅𝐢𝐱𝐛𝐚𝐧",
-      "tags": [
-        "𝐅𝐢𝐱𝐛𝐚𝐧",
-        "𝐅𝐢𝐱𝐛𝐚𝐧"
-      ],
-      "publishedAt": "2026-09-15T07:15:00Z",
-      "download": "packages/bypass.3105",
-      "sha256": "7cba3aa94b65461c9643b4e056a17c5ddc21a6c864554d83e6c3bd70a950262b",
-      "size": 3028294,
-      "supportedOS": [
-    {
-      "minimum": "15.0",
-      "maximum": "36.7"
-    }
-      ],
-      "featured": true,
-      "isPrivate": false,
-      "icon": "assets/dns.png",
-      "screenshots": [
-        "assets/IMG_0361.png",
-        "assets/IMG_0804.png",
-        "assets/IMG_3456.png",
-        "assets/IMG_1208.png"
-      ],
-      "password": "qphungios"
-    },
-    {
       "identifier": "dns",
       "name": " DNS - ( 53b3a5 ) ",
       "author": "1",
@@ -129,7 +96,7 @@
       ],
       "featured": false,
       "isPrivate": false,
-      "icon": "assets/gioi.png",
+      "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
@@ -162,7 +129,7 @@
       ],
       "featured": false,
       "isPrivate": false,
-      "icon": "assets/gioi.png",
+      "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
@@ -195,7 +162,7 @@
       ],
       "featured": false,
       "isPrivate": false,
-      "icon": "assets/gioi.png",
+      "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
@@ -228,7 +195,7 @@
       ],
       "featured": false,
       "isPrivate": false,
-      "icon": "assets/gioi.png",
+      "icon": "assets/icon.png",
       "screenshots": [
         "assets/IMG_0361.png",
         "assets/IMG_0804.png",
